@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+<rect width="400" height="220" fill="#14213d"/><circle cx="200" cy="62" r="34" fill="#e8b04b"/>
+<path d="M0 168Q100 150 200 168T400 168V220H0Z" fill="#1f6f8b"/>
+<path d="M40 160Q200 62 360 160" fill="none" stroke="#f4f1de" stroke-width="8"/><path d="M30 160H370" stroke="#f4f1de" stroke-width="8"/>
+<path d="M90 135V160M145 115V160M200 111V160M255 115V160M310 135V160" stroke="#f4f1de" stroke-width="3"/>
+<g fill="#ff7b54"><circle cx="62" cy="128" r="10"/><path d="M48 158q0-18 14-18t14 18Z"/></g>
+<g fill="#7bd389"><circle cx="338" cy="128" r="10"/><path d="M324 158q0-18 14-18t14 18Z"/></g>
+<path d="M200 58q-14-10-30-4v28q16-6 30 4q14-10 30-4V54q-16-6-30 4Zm0 0v28" fill="#fff" stroke="#14213d" stroke-width="2"/>
+<text x="200" y="204" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#fff">ShikshaSetu</text>
+</svg>
